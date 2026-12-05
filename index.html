@@ -4,18 +4,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Angelo Pintor, Mechatronics student.">
   <title>Angelo Pintor | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="header">
   <a href="#home" class="logo">AP<span>.</span></a>
 
-  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+  <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation" aria-expanded="false">
     ☰
   </button>
 
@@ -36,8 +40,8 @@
   <section class="hero section" id="home">
     <div class="hero-content reveal">
       <p class="eyebrow"><span></span> PERSONAL PORTFOLIO / 2026</p>
-
       <p class="intro-label">HELLO, I'M</p>
+
       <h1>ANGELO<br><span>PINTOR.</span></h1>
 
       <h2>MECHATRONICS STUDENT<br>& FUTURE PROFESSIONAL</h2>
@@ -69,7 +73,18 @@
           <span>AP—2026</span>
         </div>
 
-        <img src="images/angelo.jpg" alt="Portrait of Angelo Pintor">
+        <div class="photo-image-wrap">
+          <img
+            id="profileImage"
+            src="./angelo.jpg"
+            alt="Portrait of Angelo Pintor"
+          >
+          <div id="imageFallback" class="image-fallback" hidden>
+            <strong>AP.</strong>
+            <span>PHOTO NOT FOUND</span>
+            <small>Place angelo.jpg beside index.html</small>
+          </div>
+        </div>
 
         <div class="photo-bottom">
           <div>
@@ -110,20 +125,20 @@
         </p>
       </div>
 
-      <div class="about-details reveal">
-        <div class="detail-row">
+      <div class="about-details">
+        <div class="detail-row reveal">
           <span class="detail-number">01</span>
           <div>
             <h3>MY BACKGROUND</h3>
             <p>
-              I continue to develop my knowledge in
-              Mechatronics, technology, and engineering
-              through education and practical learning.
+              I continue to develop my knowledge in Mechatronics,
+              technology, and engineering through education
+              and practical learning.
             </p>
           </div>
         </div>
 
-        <div class="detail-row">
+        <div class="detail-row reveal">
           <span class="detail-number">02</span>
           <div>
             <h3>MY PERSONALITY</h3>
@@ -135,7 +150,7 @@
           </div>
         </div>
 
-        <div class="detail-row">
+        <div class="detail-row reveal">
           <span class="detail-number">03</span>
           <div>
             <h3>MY MINDSET</h3>
